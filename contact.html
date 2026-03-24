@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>All Winner Badham Milk - Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+      <h1>All Winner Badham Milk</h1>
+      <p class="tagline">Nitham Nitham Pudhusu</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="event.html">Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <section class="main-content">
+    <h2 style="color: brown;">Contact Us</h2>
+    <p>We'd love to hear from you! Reach out to us for orders, inquiries, or feedback.</p>
+
+    <div class="contact-container">
+      <div class="contact-details">
+        <h3>Address</h3>
+        <p>All Winner Badham Milk,<br>
+           Ice Keny St,<br>
+           Keelatheu,<br>
+           Karaikudi, Tamil Nadu 630003</p>
+
+        <h3>Phone</h3>
+        <p><a href="tel:9360385359">93603 85359</a></p>
+
+        <h3>Email</h3>
+        <p><a href="mailto:allwinnerbadhamilk@gmail.com">allwinnerbadhamilk@gmail.com</a></p>
+      </div>
+
+      <div class="contact-form">
+        <h3>Send us a Message</h3>
+       <form id="contactForm" action="/submit-form" method="POST">
+  <input type="text" name="name" placeholder="Your Name" required />
+  <input type="email" name="email" placeholder="Your Email" required />
+  <input type="tel" name="phone" placeholder="Your Phone Number" required />
+
+  <label for="event">Select Event</label>
+  <select id="event" name="event" required>
+    <option value="" disabled selected>Select an Event</option>
+    <option value="wedding">Wedding</option>
+    <option value="birthday">Birthday Party</option>
+    <option value="anniversary">Small Gatherings</option>
+    <option value="festival">Festival / Celebration</option>
+    <option value="others">Others</option>
+  </select>
+
+  <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+
+  <button type="submit" class="cta-btn">Submit</button>
+</form>
+
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="currentYear"></span> All Winner Badham Milk. All rights reserved.</p>
+    <p>Made with ❤️ in Tamil Nadu</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="javascript.js"></script>
+
+</body>
+</html>
